@@ -1,0 +1,33 @@
+{% extends 'tasks/base.html' %}
+{% block title %}Recursos{% endblock %}
+
+{% block content %}
+<div class="resources-container">
+
+    <h2>Recursos para la tarea: {{ task.title }}</h2>
+
+    <table class="resources-table">
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Asignar</th>
+        </tr>
+
+        {% for r in recursos %}
+        <tr>
+            <td>{{ r.id }}</td>
+            <td>{{ r.nombre }}</td>
+            <td>
+                <form method="post" style="margin:0;">
+                    {% csrf_token %}
+                    <input type="hidden" name="recurso_id" value="{{ r.id }}">
+                    <input type="hidden" name="recurso_nombre" value="{{ r.nombre }}">
+                    <button type="submit" class="btn-assign">Asignar</button>
+                </form>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</div>
+{% endblock %}

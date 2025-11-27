@@ -1,0 +1,20 @@
+{% extends 'tasks/base.html' %}
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<div class="tasks-container">
+
+    <h2>Bienvenido a CUC TODO</h2>
+
+    <p>Organiza tus actividades, controla tu progreso y gestiona recursos.</p>
+
+    <hr><br>
+
+    {% if user.is_authenticated %}
+        <a href="{% url 'task_list' %}" class="btn-create">Ir a mis tareas</a>
+    {% else %}
+        <a href="{% url 'login' %}" class="btn-create">Iniciar sesión</a>
+        <a href="{% url 'register' %}" class="btn-create" style="margin-left:10px;">Registrarse</a>
+    {% endif %}
+</div>
+{% endblock %}

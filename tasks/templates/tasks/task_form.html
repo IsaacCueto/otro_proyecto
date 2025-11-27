@@ -1,0 +1,40 @@
+{% extends 'tasks/base.html' %}
+{% block title %}{{ action }} tarea{% endblock %}
+
+{% block content %}
+<div class="form-card">
+
+    <h2 class="form-title">{{ action }} tarea</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        <!-- TÍTULO -->
+        <div class="floating-group">
+            <i class="fa fa-pencil"></i>
+            <input 
+                type="text" 
+                name="title" 
+                value="{{ task.title|default_if_none:'' }}"
+                placeholder=" "
+                required
+            >
+            <label>Título</label>
+        </div>
+
+        <!-- DESCRIPCIÓN -->
+        <div class="floating-group">
+            <i class="fa fa-align-left"></i>
+            <textarea 
+                name="description" 
+                placeholder=" "
+            >{{ task.description|default_if_none:'' }}</textarea>
+            <label>Descripción</label>
+        </div>
+
+        <button type="submit" class="btn-submit-pro">{{ action }}</button>
+
+    </form>
+
+</div>
+{% endblock %}

@@ -1,0 +1,795 @@
+/* ----------  RESET & BASE  ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f6fa;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #333;
+}
+
+/* ----------  HEADER  ---------- */
+header {
+    background: #005BBB; 
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+header a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: #fff;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 15px rgba(0,0,0,0.1);
+}
+
+/* ---------- TITULOS ---------- */
+h2 {
+    margin-bottom: 15px;
+    color: #1c3d7a;
+}
+
+/* ---------- BOTONES Y LINKS ---------- */
+.btn, button {
+    display: inline-block;
+    background: #005BBB;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.btn:hover, button:hover {
+    background: #004a94;
+}
+
+/* ---------- TABLA ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th {
+    background: #005BBB;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #eef4ff;
+}
+
+/* ---------- FORMULARIOS ---------- */
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+textarea {
+    height: 120px;
+}
+
+/* ---------- MENSAJES ---------- */
+ul li {
+    background: #ffefc1;
+    border-left: 4px solid #ffbe3d;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+
+/* ---------- LOGIN & REGISTER ---------- */
+.auth-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.auth-container h2 {
+    margin-bottom: 20px;
+    color: #005BBB;
+}
+
+.auth-container form {
+    text-align: left;
+}
+
+.auth-container button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.auth-links {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.auth-links a {
+    color: #005BBB;
+    text-decoration: none;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- FORMULARIOS DE TAREAS ---------- */
+
+.task-form-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.task-form-container h2 {
+    margin-bottom: 20px;
+    color: #005BBB;
+    text-align: center;
+}
+
+.task-form-container form {
+    margin-top: 15px;
+}
+
+.task-form-container label {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.task-form-container button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.task-form-container textarea {
+    resize: vertical;
+}
+
+/* ---------- FORMULARIOS PRO (Glass + Icons + Animations) ---------- */
+
+.task-form-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+    animation: fadeIn 0.6s ease-out;
+}
+
+.task-form-container h2 {
+    margin-bottom: 25px;
+    color: #005BBB;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ICONOS */
+.input-group {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.input-group i {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #005BBB;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px 12px 12px 45px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #005BBB;
+    box-shadow: 0 0 8px rgba(0, 91, 187, 0.3);
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* BOTÓN */
+.task-form-container button {
+    width: 100%;
+    background: linear-gradient(90deg, #005BBB, #0073E6);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.task-form-container button:hover {
+    background: linear-gradient(90deg, #004A94, #005BBB);
+    transform: translateY(-2px);
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------- TABLA PRO DE TAREAS ---------- */
+
+.tasks-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.tasks-container h2 {
+    color: #005BBB;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Botón crear */
+.btn-create {
+    background: #005BBB;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-create:hover {
+    background: #004A94;
+}
+
+/* TABLA */
+.tasks-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.tasks-table th {
+    background: #005BBB;
+    color: white;
+    padding: 12px;
+}
+
+.tasks-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* FILA HOVER */
+.tasks-table tr:hover td {
+    background: #eef5ff;
+}
+
+/* ---------- ESTILO PARA LAS ACCIONES ---------- */
+
+.task-actions a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #005BBB;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.task-actions a:hover {
+    color: #003e85;
+}
+
+/* COMPLETADA */
+.status-completed {
+    color: #1e7d2e;
+    font-weight: bold;
+}
+
+/* PENDIENTE */
+.status-pending {
+    color: #c77a00;
+    font-weight: bold;
+}
+
+/* ---------- TABLA DE RECURSOS ---------- */
+
+.resources-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.resources-container h2 {
+    color: #005BBB;
+    margin-bottom: 20px;
+}
+
+.resources-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.resources-table th {
+    background: #005BBB;
+    color: white;
+    padding: 12px;
+}
+
+.resources-table td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+.resources-table tr:hover td {
+    background: #eef5ff;
+}
+
+.btn-assign {
+    background: #005BBB;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-assign:hover {
+    background: #003E87;
+}
+
+.delete-box {
+    max-width: 450px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    animation: fadeIn 0.5s ease;
+}
+
+.delete-box h2 {
+    color: #c62828;
+    margin-bottom: 20px;
+}
+
+.btn-danger {
+    background: #d32f2f;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-danger:hover {
+    background: #b71c1c;
+}
+
+.btn-cancel {
+    margin-left: 15px;
+    background: #757575;
+}
+
+/* ---------- DARK MODE ---------- */
+
+body.dark {
+    background: #0f1115;
+    color: #e2e2e2;
+}
+
+body.dark header {
+    background: #111827;
+    color: #e2e2e2;
+}
+
+body.dark .container,
+body.dark .task-form-container,
+body.dark .tasks-container,
+body.dark .resources-container,
+body.dark .delete-box,
+body.dark .auth-container {
+    background: #1a1f28;
+    color: #e2e2e2;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.4);
+}
+
+body.dark table th {
+    background: #1f2937;
+}
+
+body.dark table td {
+    background: #111827;
+    border-bottom: 1px solid #333;
+}
+
+body.dark tr:hover td {
+    background: #1f2230;
+}
+
+body.dark input,
+body.dark textarea {
+    background: #111827;
+    color: #e2e2e2;
+    border: 1px solid #333;
+}
+
+body.dark .btn-create,
+body.dark button,
+body.dark .btn-assign,
+body.dark .btn-danger {
+    background: #2563eb !important;
+}
+
+body.dark a {
+    color: #60a5fa;
+}
+
+/* ----- BOTONES MINIMALISTAS DE ACCIÓN ----- */
+
+.action-btn {
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: 0.25s;
+}
+
+/* Completar */
+.action-complete {
+    color: #1e7d2e;
+    border-color: #1e7d2e;
+}
+.action-complete:hover {
+    background: #1e7d2e;
+    color: white;
+}
+
+/* Editar */
+.action-edit {
+    color: #2563eb;
+    border-color: #2563eb;
+}
+.action-edit:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* Eliminar */
+.action-delete {
+    color: #d32f2f;
+    border-color: #d32f2f;
+}
+.action-delete:hover {
+    background: #d32f2f;
+    color: white;
+}
+
+/* Recursos */
+.action-resource {
+    color: #7e3ff2;
+    border-color: #7e3ff2;
+}
+.action-resource:hover {
+    background: #7e3ff2;
+    color: white;
+}
+
+/* MODO OSCURO */
+body.dark .action-btn {
+    opacity: 0.9;
+}
+
+body.dark .action-btn:hover {
+    opacity: 1;
+}
+
+
+/* ---------- MODAL ELIMINAR ---------- */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(3px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.modal-box {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+.modal-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal-btn {
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.cancel-btn {
+    background: #e5e7eb;
+    color: #374151;
+}
+.cancel-btn:hover {
+    background: #d1d5db;
+}
+
+.delete-btn {
+    background: #d32f2f;
+    color: white;
+}
+.delete-btn:hover {
+    background: #b71c1c;
+}
+
+/* MODO OSCURO */
+body.dark .modal-box {
+    background: #1f2937;
+    color: white;
+}
+
+body.dark .cancel-btn {
+    background: #374151;
+    color: white;
+}
+body.dark .cancel-btn:hover {
+    background: #4b5563;
+}
+
+/* ---------- FORMULARIO ULTRA PRO ---------- */
+
+.form-card {
+    width: 100%;
+    max-width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.form-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #005BBB;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* GROUP */
+.floating-group {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.floating-group input,
+.floating-group textarea {
+    width: 100%;
+    padding: 18px 16px 10px 45px;
+    font-size: 16px;
+    border: 1.6px solid #ccc;
+    border-radius: 10px;
+    background: #fafafa;
+    transition: 0.25s;
+}
+
+.floating-group textarea {
+    min-height: 140px;
+}
+
+.floating-group input:focus,
+.floating-group textarea:focus {
+    border-color: #005BBB;
+    background: #fff;
+    box-shadow: 0 0 6px rgba(0,91,187,0.3);
+    outline: none;
+}
+
+/* LABEL flotante */
+.floating-group label {
+    position: absolute;
+    top: 16px;
+    left: 45px;
+    font-size: 16px;
+    color: #777;
+    transition: 0.25s;
+    pointer-events: none;
+}
+
+/* Cuando el input tiene algo o está en focus */
+.floating-group input:focus + label,
+.floating-group input:not(:placeholder-shown) + label,
+.floating-group textarea:focus + label,
+.floating-group textarea:not(:placeholder-shown) + label {
+    top: -8px;
+    left: 40px;
+    background: white;
+    padding: 0 6px;
+    font-size: 13px;
+    color: #005BBB;
+}
+
+/* ÍCONO */
+.floating-group i {
+    position: absolute;
+    top: 18px;
+    left: 15px;
+    font-size: 20px;
+    color: #005BBB;
+}
+
+/* BOTÓN ULTRA PRO */
+.btn-submit-pro {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 18px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #005BBB, #0077FF);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-submit-pro:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(90deg, #004A94, #0060D0);
+}
+
+/* MODO OSCURO */
+body.dark .form-card {
+    background: #1f2937;
+    color: white;
+    box-shadow: 0 6px 25px rgba(255,255,255,0.08);
+}
+
+body.dark .floating-group input,
+body.dark .floating-group textarea {
+    background: #111827;
+    border-color: #333;
+    color: white;
+}
+
+body.dark .floating-group label {
+    background: #1f2937;
+}
+
+body.dark .btn-submit-pro {
+    background: #2563eb;
+}

@@ -1,0 +1,80 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}CUC TODO{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'tasks/style.css' %}?v=2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="{% static 'favicon.ico' %}">
+</head>
+<body>
+    <header>
+    <h1>CUC TODO</h1>
+
+    <div style="margin-top: 10px;">
+        {% if user.is_authenticated %}
+            <a href="{% url 'task_list' %}">Mis tareas</a> |
+            <a href="{% url 'logout' %}">Salir</a>
+        {% else %}
+            <a href="{% url 'login' %}">Ingresar</a> |
+            <a href="{% url 'register' %}">Registrarse</a>
+        {% endif %}
+
+        <!-- BOTÓN DE MODO OSCURO -->
+        <button id="darkModeToggle" style="margin-left: 20px; padding:6px 12px; border-radius:8px; border:none; cursor:pointer;">
+            🌙 Oscuro
+        </button>
+    </div>
+</header>
+
+    {% if messages %}
+        <ul>
+            {% for message in messages %}
+                <li>{{ message }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+    {% block content %}{% endblock %}
+
+    <script>
+    const body = document.body;
+    const toggle = document.getElementById("darkModeToggle");
+
+    // Cargar estado guardado
+    if (localStorage.getItem("darkMode") === "true") {
+        body.classList.add("dark");
+        toggle.textContent = "☀️ Claro";
+    }
+
+    toggle.addEventListener("click", () => {
+        body.classList.toggle("dark");
+
+        if (body.classList.contains("dark")) {
+            toggle.textContent = "☀️ Claro";
+            localStorage.setItem("darkMode", "true");
+        } else {
+            toggle.textContent = "🌙 Oscuro";
+            localStorage.setItem("darkMode", "false");
+        }
+    });
+</script>
+
+<script>
+    function openDeleteModal(taskId) {
+        const modal = document.getElementById('deleteModal');
+        const btn = document.getElementById('confirmDeleteBtn');
+        
+        btn.href = `/tasks/delete/${taskId}/`;
+        modal.style.display = "flex";
+    }
+
+    function closeDeleteModal() {
+        document.getElementById('deleteModal').style.display = "none";
+    }
+</script>
+
+
+</body>
+</html>
